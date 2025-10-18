@@ -10,7 +10,7 @@ app = Flask(__name__)
 CORS(app)  # Enable CORS for frontend connection
 
 # Configuration
-THINGSPEAK_CHANNEL_ID = "2817609"  # Your channel ID
+THINGSPEAK_CHANNEL_ID = "2868646"  # Your channel ID
 THINGSPEAK_READ_KEY = "W3V4KG2RUS82AJ9X"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "AIzaSyAFCKgqhNrK_OhsSe6zbgKYFxWViLIr_II")
 THINGSPEAK_BASE_URL = "https://api.thingspeak.com/channels"
